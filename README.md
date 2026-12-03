@@ -97,7 +97,7 @@ Em andamento: filtragem dos dados por empresa, ocupação e período, construç�
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=github,mysql&theme=light" height="48"/>
   </a>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" height="28" />
+  <img src="assets/powerbi-icon.png" height="48" style="background-color:white;border-radius:6px;" />
 </p>
 
 - Base de dados RAIS
